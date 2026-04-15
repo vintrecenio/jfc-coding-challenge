@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.JFCCodingChallenge" parent="Theme.MaterialComponents.Light" />
+</resources>
